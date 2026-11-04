@@ -1,0 +1,1 @@
+from gdo.silly_post.module_silly_post import module_silly_post
